@@ -1,0 +1,146 @@
+[
+  {
+    "id": "promise",
+    "name": "Promise",
+    "collection": "Scripture Collection",
+    "price": 3200,
+    "scent": "Amber \u00b7 Vanilla \u00b7 Sandalwood",
+    "mood": "Hope",
+    "verse": "For all the promises of God in Him are yes.",
+    "ref": "2 Corinthians 1:20",
+    "desc": "A warm, enveloping fragrance created for quiet confidence and renewed hope.",
+    "notes": [
+      "Golden amber",
+      "Madagascar vanilla",
+      "Sandalwood"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "still-waters",
+    "name": "Still Waters",
+    "collection": "Peace Collection",
+    "price": 3000,
+    "scent": "Eucalyptus \u00b7 Linen \u00b7 White Tea",
+    "mood": "Peace",
+    "verse": "He leads me beside quiet waters.",
+    "ref": "Psalm 23:2",
+    "desc": "A clean, restorative candle inspired by unhurried moments and deep peace.",
+    "notes": [
+      "Eucalyptus",
+      "Fresh linen",
+      "White tea"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": "New"
+  },
+  {
+    "id": "morning-mercy",
+    "name": "Morning Mercy",
+    "collection": "Renewal Collection",
+    "price": 3000,
+    "scent": "Bergamot \u00b7 Neroli \u00b7 Cedar",
+    "mood": "Renewal",
+    "verse": "His mercies are new every morning.",
+    "ref": "Lamentations 3:23",
+    "desc": "Bright citrus and tranquil woods for a graceful beginning to every day.",
+    "notes": [
+      "Bergamot",
+      "Neroli",
+      "Cedarwood"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": ""
+  },
+  {
+    "id": "abide",
+    "name": "Abide",
+    "collection": "Presence Collection",
+    "price": 3400,
+    "scent": "Fig \u00b7 Cashmere \u00b7 Tonka",
+    "mood": "Comfort",
+    "verse": "Abide in Me, and I in you.",
+    "ref": "John 15:4",
+    "desc": "A soft, sophisticated blend that evokes belonging, warmth, and enduring presence.",
+    "notes": [
+      "Ripe fig",
+      "Cashmere",
+      "Tonka bean"
+    ],
+    "burn": "50\u201360 hours",
+    "badge": "Limited"
+  },
+  {
+    "id": "lion-of-judah",
+    "name": "Lion of Judah",
+    "collection": "Courage Collection",
+    "price": 3400,
+    "scent": "Leather \u00b7 Oud \u00b7 Black Pepper",
+    "mood": "Courage",
+    "verse": "Behold, the Lion from the tribe of Judah has overcome.",
+    "ref": "Revelation 5:5",
+    "desc": "A bold, architectural fragrance for conviction, strength, and courageous living.",
+    "notes": [
+      "Black pepper",
+      "Saffron leather",
+      "Smoked oud"
+    ],
+    "burn": "50\u201360 hours",
+    "badge": ""
+  },
+  {
+    "id": "joy-comes",
+    "name": "Joy Comes",
+    "collection": "Joy Collection",
+    "price": 3000,
+    "scent": "Mandarin \u00b7 Peony \u00b7 Honey",
+    "mood": "Joy",
+    "verse": "Joy comes in the morning.",
+    "ref": "Psalm 30:5",
+    "desc": "Radiant florals and luminous citrus designed to brighten the atmosphere.",
+    "notes": [
+      "Mandarin",
+      "Peony",
+      "Wild honey"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": ""
+  },
+  {
+    "id": "refuge",
+    "name": "Refuge",
+    "collection": "Peace Collection",
+    "price": 3200,
+    "scent": "Cypress \u00b7 Rain \u00b7 Vetiver",
+    "mood": "Peace",
+    "verse": "God is our refuge and strength.",
+    "ref": "Psalm 46:1",
+    "desc": "A grounded, rain-washed fragrance for rest, safety, and quiet reflection.",
+    "notes": [
+      "Rainwater",
+      "Cypress",
+      "Vetiver"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": ""
+  },
+  {
+    "id": "flourish",
+    "name": "Flourish",
+    "collection": "Renewal Collection",
+    "price": 3200,
+    "scent": "Gardenia \u00b7 Green Fig \u00b7 Moss",
+    "mood": "Renewal",
+    "verse": "You will be like a watered garden.",
+    "ref": "Isaiah 58:11",
+    "desc": "Verdant florals and living greens composed to celebrate growth in every season.",
+    "notes": [
+      "Gardenia",
+      "Green fig",
+      "Soft moss"
+    ],
+    "burn": "45\u201355 hours",
+    "badge": "Editor's Pick"
+  }
+]
